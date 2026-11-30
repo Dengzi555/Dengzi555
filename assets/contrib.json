@@ -24,7 +24,7 @@
     },
     {
       "repo": "reflex-dev/reflex",
-      "stars": 29053,
+      "stars": 29055,
       "desc": "🕸️ Web apps in pure Python 🐍",
       "owner": "reflex-dev",
       "logo": {
@@ -38,7 +38,7 @@
     },
     {
       "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
-      "stars": 25839,
+      "stars": 25911,
       "desc": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
       "owner": "awesome-dsh-plugin",
       "logo": {
@@ -52,7 +52,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 85928,
+      "stars": 85987,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -66,7 +66,7 @@
     },
     {
       "repo": "agno-agi/agno",
-      "stars": 43331,
+      "stars": 43340,
       "desc": "The self-managing agent platform",
       "owner": "agno-agi",
       "logo": {
@@ -80,7 +80,7 @@
     },
     {
       "repo": "psf/black",
-      "stars": 42228,
+      "stars": 42238,
       "desc": "The uncompromising Python code formatter",
       "owner": "psf",
       "logo": {
@@ -94,7 +94,7 @@
     },
     {
       "repo": "agentscope-ai/agentscope",
-      "stars": 36875,
+      "stars": 36925,
       "desc": "Build and run agents you can see, understand and trust.",
       "owner": "agentscope-ai",
       "logo": {
@@ -108,7 +108,7 @@
     },
     {
       "repo": "sympy/sympy",
-      "stars": 15141,
+      "stars": 15148,
       "desc": "A computer algebra system written in pure Python",
       "owner": "sympy",
       "logo": {
@@ -121,5 +121,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-11-29T08:42:10.590571+00:00"
+  "generated_at": "2026-11-30T09:49:51.762895+00:00"
 }
