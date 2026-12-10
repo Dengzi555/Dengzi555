@@ -5,8 +5,8 @@
 
 <!-- CONTRIB:BEGIN -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=49a02356f1ed">
-  <img src="./assets/contrib-light.svg?v=49a02356f1ed" width="100%" alt="Merged pull requests and repositories">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg?v=edaf6c8f5d4c">
+  <img src="./assets/contrib-light.svg?v=edaf6c8f5d4c" width="100%" alt="Merged pull requests and repositories">
 </picture>
 <!-- CONTRIB:END -->
 
